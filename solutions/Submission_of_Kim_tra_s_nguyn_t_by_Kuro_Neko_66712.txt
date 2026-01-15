@@ -1,0 +1,32 @@
+/**
+ * Problem: Submission of Kiểm tra số nguyên tố by Kuro_Neko
+ * Submission ID: 66712
+ * Language: Ruby
+ * User: Kuro_Neko
+ */
+
+input = gets.chomp
+n = input.to_i
+
+def nguyento(n)
+    if n <= 1
+        return false
+    elsif n <= 3
+        return true
+    elsif n % 2 == 0 || n % 3 == 0
+        return false
+    end
+    for i in (5..(n**0.5).to_i + 1).step(6)
+        if n % i == 0 || n % (i + 2) == 0
+            return false
+        end
+    end
+    return true
+end
+
+if nguyento(n)
+    puts "Yes"
+else
+    puts "No"
+end
+

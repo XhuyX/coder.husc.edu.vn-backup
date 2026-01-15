@@ -1,0 +1,13 @@
+# Bỏ qua thư mục thư viện nặng nề
+node_modules/
+
+# Bỏ qua file cấu hình môi trường (chứa Cookie nhạy cảm nếu bạn dùng .env)
+.env
+
+# Bỏ qua file debug tạm thời (nếu có)
+debug_page_1.html
+
+# Bỏ qua các file log hệ thống
+npm-debug.log
+Thumbs.db
+.DS_Store

@@ -1,0 +1,29 @@
+/**
+ * Problem: Submission of Kiểm tra số nguyên tố by Kuro_Neko
+ * Submission ID: 67888
+ * Language: Kotlin
+ * User: Kuro_Neko
+ */
+
+fun check(n: Int): Int {
+    if (n < 2) {
+        return 0
+    }
+    for (i in 2..Math.sqrt(n.toDouble()).toInt()) {
+        if (n % i == 0) {
+            return 0
+        }
+    }
+    return 1
+}
+
+fun main() {
+    var n = readLine()?.toInt() ?: 0
+
+    if (check(n) == 1) {
+        println("Yes")
+    } else {
+        println("No")
+    }
+}
+

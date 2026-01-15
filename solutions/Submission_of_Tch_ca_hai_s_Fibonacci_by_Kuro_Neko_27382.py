@@ -1,0 +1,39 @@
+/**
+ * Problem: Submission of Tích của hai số Fibonacci by Kuro_Neko
+ * Submission ID: 27382
+ * Language: Python 3
+ * User: Kuro_Neko
+ */
+
+fibo=[0,1,1]
+sibo={0,1}
+for z in range(3,45):
+    x=fibo[z-1]+ fibo[z-2]
+    fibo.append(x)
+    sibo.add(x)
+
+def bin(a,x,l,r):
+    while l<=r:
+        m = (l+r)//2
+        if a[m]==x:
+            return 1
+        elif a[m]>x:
+            r=m-1
+        else:
+            l=m+1
+    return 0
+for _ in range (int(input())):
+    n=int(input())
+    if n in sibo:
+        print("Yes")
+    else:
+        c = 0
+        for i in range(3, len(fibo) - 1):
+            if n / fibo[i] in sibo:
+                c = 1
+                break
+        if c:
+            print("Yes")
+        else:
+            print("No")
+

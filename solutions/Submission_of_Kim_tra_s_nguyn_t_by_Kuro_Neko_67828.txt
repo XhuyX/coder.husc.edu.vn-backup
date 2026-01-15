@@ -1,0 +1,30 @@
+/**
+ * Problem: Submission of Kiểm tra số nguyên tố by Kuro_Neko
+ * Submission ID: 67828
+ * Language: TCL
+ * User: Kuro_Neko
+ */
+
+proc check n {
+    if {$n < 2} {
+        return 0
+    }
+    set i 2
+    while {$i * $i <= $n} {
+        if {$n % $i == 0} {
+            return 0
+        }
+        set i [expr {$i + 1}]
+    }
+    return 1
+}
+
+
+gets stdin n
+
+if {[check $n]} {
+    puts "Yes"
+} else {
+    puts "No"
+}
+

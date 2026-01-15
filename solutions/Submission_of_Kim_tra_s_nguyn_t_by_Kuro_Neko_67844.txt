@@ -1,0 +1,29 @@
+/**
+ * Problem: Submission of Kiểm tra số nguyên tố by Kuro_Neko
+ * Submission ID: 67844
+ * Language: Groovy
+ * User: Kuro_Neko
+ */
+
+def check(n) {
+    if (n < 2) {
+        return 0
+    }
+    def i = 2
+    while (i * i <= n) {
+        if (n % i == 0) {
+            return 0
+        }
+        i++
+    }
+    return 1
+}
+
+def n = System.in.newReader().readLine() as Integer
+
+if (check(n)) {
+    println "Yes"
+} else {
+    println "No"
+}
+
